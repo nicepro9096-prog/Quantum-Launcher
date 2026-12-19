@@ -10,7 +10,7 @@ i18n
       en: { translation: translationEn },
       ru: { translation: translationRu },
     },
-    lng: 'ru', // язык по умолчанию
+    lng: localStorage.getItem('language') || 'en',
     fallbackLng: 'en',
     interpolation: {
       escapeValue: false, // React уже экранирует

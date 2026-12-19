@@ -1,5 +1,5 @@
 {
-  "name": "freedom",
+  "name": "quantum-launcher",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -23,6 +23,7 @@
     "https-proxy-agent": "^7.0.5",
     "i18next": "^23.15.1",
     "idb": "^8.0.0",
+    "lucide-react": "^0.468.0",
     "node-fetch": "^3.3.2",
     "react": "^17.0.2",
     "react-beautiful-dnd": "^13.1.1",
