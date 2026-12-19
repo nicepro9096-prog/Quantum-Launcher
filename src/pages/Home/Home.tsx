@@ -192,7 +192,7 @@ const Home: React.FC = () => {
     }
   };
   
-  const arrayBufferToBase64 = (buffer: ArrayBuffer): string => {
+  const arrayBufferToBase64 = (buffer: Uint8Array): string => {
     let binary = '';
     const bytes = new Uint8Array(buffer);
     for (let i = 0; i < bytes.byteLength; i++) {

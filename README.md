@@ -1,11 +1,11 @@
 
-<div align="center"> <img src="/resources/icon.gif" width="250px" height="250px" /> <h1 align="center">Freedom Launcher</h1> <p align="center"> <strong>A lightweight game launcher with built-in torrent support and customizable UI.</strong> </p> </div>
+<div align="center"> <img src="/resources/icon.gif" width="250px" height="250px" /> <h1 align="center">Quantum Launcher</h1> <p align="center"> <strong>A lightweight game launcher with built-in torrent support and customizable UI.</strong> </p> </div>
 
 ---
 
-# Freedom Launcher
+# Quantum Launcher
 
-Freedom Launcher is a convenient and customizable launcher for games and applications, developed using **Tauri**, **React**, and **Rust**.  
+Quantum Launcher is a convenient and customizable launcher for games and applications, developed using **Tauri**, **React**, and **Rust**.  
 The app allows users to efficiently manage games, customize the appearance, modify the interface, and utilize localization features.
 
 ![Main Window](resources/Main.png)

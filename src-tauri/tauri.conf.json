@@ -7,7 +7,7 @@
     "distDir": "../dist"
   },
   "package": {
-    "productName": "Freedom",
+    "productName": "Quantum Launcher",
     "version": "0.1.0"
   },
   "tauri": {
@@ -48,7 +48,7 @@
       {
         "label": "main",
         "url": "index.html",
-        "title": "Freedom",
+        "title": "Quantum Launcher",
         "width": 1400,
         "height": 780,
         "decorations": false,

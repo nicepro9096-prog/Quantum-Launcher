@@ -51,7 +51,7 @@ const Settings: React.FC = () => {
       setOnTop(settings.onTop ?? false);
       setFontFamily(settings.fontFamily || 'Arial');
       setFontSize(settings.fontSize || 14);
-      setLanguage(settings.language || 'ru'); // Загружаем 
+      setLanguage(settings.language || 'en'); // Загружаем 
     }
   }, []);
 
