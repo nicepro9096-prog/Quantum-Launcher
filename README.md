@@ -124,3 +124,17 @@ The project is distributed under the MIT License. See [LICENSE](https://chatgpt.
 ## 💡 Suggestions for Improvement
 
 If you have ideas or suggestions, feel free to create a new **Issue** in the repository.
+
+## Windows builds
+
+The **Build Windows** GitHub Actions workflow runs on pushes to `main` and can
+also be started from the Actions tab. It uploads the application executable,
+NSIS installer, and MSI installer as the `Quantum-Launcher-Windows` artifact.
+The Windows build requires Node.js 20, Rust stable, the Microsoft C++ build
+tools, and the Tauri v1 Windows prerequisites.
+
+The bundle identifier is now `com.quantumlauncher.app`; changing it from the
+legacy identifier can change the installer identity and application data paths.
+The old optional `NodeScript` helper is not included in this repository or in
+the build, so the legacy `python_script` command cannot run without separately
+restoring that helper.

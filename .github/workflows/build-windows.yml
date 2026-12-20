@@ -1,0 +1,51 @@
+name: Build Windows
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Set up Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build Windows application and installers
+        run: npm run tauri build
+
+      - name: Verify build outputs
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem src-tauri/target/release -Filter *.exe -File
+          $nsis = Get-ChildItem src-tauri/target/release/bundle/nsis -Filter *.exe -File
+          $msi = Get-ChildItem src-tauri/target/release/bundle/msi -Filter *.msi -File
+          if (-not $exe -or -not $nsis -or -not $msi) {
+            throw 'Expected executable, NSIS installer, and MSI installer were not all produced.'
+          }
+
+      - name: Upload Windows builds
+        uses: actions/upload-artifact@v4
+        with:
+          name: Quantum-Launcher-Windows
+          path: |
+            src-tauri/target/release/*.exe
+            src-tauri/target/release/bundle/**/*.exe
+            src-tauri/target/release/bundle/**/*.msi
+          if-no-files-found: error

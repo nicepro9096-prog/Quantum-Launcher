@@ -1,7 +1,6 @@
 {
   "build": {
     "beforeDevCommand": "npm run dev",
-    
     "beforeBuildCommand": "npm run build",
     "devPath": "http://localhost:1420",
     "distDir": "../dist"
@@ -14,7 +13,7 @@
     "allowlist": {
       "all": true,
       "fs": {
-        "all": true, 
+        "all": true,
         "readFile": true,
         "writeFile": true,
         "readDir": true,
@@ -24,9 +23,7 @@
         "removeFile": true,
         "renameFile": true,
         "exists": true
-      
       },
-
       "shell": {
         "all": true
       }
@@ -37,12 +34,11 @@
         "url": "splash.html",
         "fullscreen": false,
         "resizable": false,
-        
         "visible": true,
         "decorations": false,
-        "transparent": true, 
+        "transparent": true,
         "alwaysOnTop": true,
-        "width": 800,  
+        "width": 800,
         "height": 600
       },
       {
@@ -54,7 +50,7 @@
         "decorations": false,
         "resizable": true,
         "fullscreen": false,
-        "visible": false,  
+        "visible": false,
         "alwaysOnTop": false
       }
     ],
@@ -63,8 +59,11 @@
     },
     "bundle": {
       "active": true,
-      "targets": "all",
-      "identifier": "com.freedom.dev",
+      "targets": [
+        "msi",
+        "nsis"
+      ],
+      "identifier": "com.quantumlauncher.app",
       "icon": [
         "icons/32x32.png",
         "icons/128x128.png",
@@ -73,11 +72,6 @@
         "icons/icon.png",
         "icons/icon.ico"
       ]
-      ,
-      "resources": [
-        "NodeScript/**/*"
-      ]
     }
-    
   }
 }
